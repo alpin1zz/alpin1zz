@@ -18,8 +18,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/lang-stats-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/lang-stats.svg" alt="Live language distribution" width="480"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/live-stats/lang-stats-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/live-stats/lang-stats.svg" alt="Live language distribution" width="480"/>
   </picture>
 </p>
 
@@ -45,8 +45,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/project-card-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/project-card.svg" alt="Latest project" width="480"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/live-stats/project-card-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/live-stats/project-card.svg" alt="Latest project" width="480"/>
   </picture>
 </p>
 
