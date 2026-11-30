@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="204" viewBox="0 0 480 204">
+<rect x="0.5" y="0.5" width="479" height="203" rx="14" fill="#ffffff44" stroke="#d0d7de77"/>
+<text x="20" y="36" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#24292f">LANGUAGE DISTRIBUTION</text>
+<text x="460" y="36" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#57606a">2 repos</text>
+<text x="20" y="71" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">PHP</text>
+<rect x="140" y="62" width="270" height="9" rx="4.5" fill="#d0d7de44"/>
+<rect x="140" y="62" width="257" height="9" rx="4.5" fill="#4F5D95"/>
+<text x="460" y="71" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">95.0%</text>
+<text x="20" y="101" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">JavaScript</text>
+<rect x="140" y="92" width="270" height="9" rx="4.5" fill="#d0d7de44"/>
+<rect x="140" y="92" width="9" height="9" rx="4.5" fill="#f1e05a"/>
+<text x="460" y="101" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">3.5%</text>
+<text x="20" y="131" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">Python</text>
+<rect x="140" y="122" width="270" height="9" rx="4.5" fill="#d0d7de44"/>
+<rect x="140" y="122" width="4" height="9" rx="4.5" fill="#3572A5"/>
+<text x="460" y="131" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#24292f">1.5%</text>
+<line x1="20" y1="160" x2="460" y2="160" stroke="#d0d7de77"/>
+<text x="20" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#57606a">alpin1zz · auto-updated 30 Nov 2026 22:20 UTC</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="158" viewBox="0 0 480 158">
+<rect x="0.5" y="0.5" width="479" height="157" rx="14" fill="#ffffff44" stroke="#d0d7de77"/>
+<text x="20" y="34" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#57606a">LATEST PROJECT</text>
+<text x="20" y="62" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#24292f">alpin1zz</text>
+<text x="20" y="88" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">No description</text>
+<circle cx="26" cy="118" r="5" fill="#3572A5"/>
+<text x="38" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#24292f">Python</text>
+<text x="170" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">★ 1</text>
+<text x="240" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">⑂ 0</text>
+<text x="460" y="122" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">updated 30 Nov 2026</text>
+</svg>
