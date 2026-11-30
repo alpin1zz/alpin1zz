@@ -3,12 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&background=00000000&center=true&vCenter=true&width=700&lines=Software+Developer;Automation+%26+Bot+Development" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&background=00000000&center=true&vCenter=true&width=700&lines=Software+Developer;Automation+%26+Bot+Development;WhatsApp+Tools+%26+Scripts" alt="typing"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/alpin1zz?style=flat-square&label=Followers" alt="Followers"/>
   <img src="https://komarev.com/ghpvc/?username=alpin1zz&style=flat-square&color=1F6FEB&label=Profile+views" alt="Profile views"/>
+  <img src="https://img.shields.io/github/stars/alpin1zz?style=flat-square&label=Stars&affiliations=ALL" alt="Stars"/>
   <img src="https://img.shields.io/badge/Location-Dublin%2C%20Ireland-1F6FEB?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/On%20GitHub-since%20June%202025-1F6FEB?style=flat-square&logo=github&logoColor=white" alt="Since"/>
 </p>
@@ -16,7 +17,13 @@
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alpin1zz&layout=compact&theme=transparent&hide_border=true&langs_count=10" alt="Language distribution" height="170"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/lang-stats-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/lang-stats.svg" alt="Live language distribution" width="480"/>
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=alpin1zz&hide_border=true&ring=58A6FF&fire=DD6B20&currStreakLabel=58A6FF&date_format=%5B%25d%20%25b%20%25Y%5D" alt="Contribution streak" height="170"/>
 </p>
 
@@ -32,6 +39,15 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alpin1zz&theme=transparent" alt="Detailed statistics" width="49%"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=alpin1zz&theme=transparent" alt="Productive time" width="49%"/>
+</p>
+
+## Projects
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/project-card-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/alpin1zz/alpin1zz/output/project-card.svg" alt="Latest project" width="480"/>
+  </picture>
 </p>
 
 ## Contributions
@@ -57,7 +73,7 @@
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,go,java,c,cpp,cs,php,ruby,rust,kotlin,swift,dart,bash,nodejs,git,linux,sqlite,mysql,postgres,mongo,redis,firebase&theme=dark" alt="Stack"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,go,php,java,c,cpp,cs,ruby,rust,kotlin,swift,dart,bash,nodejs,git,linux,sqlite,mysql,postgres,mongo,redis,firebase&theme=dark" alt="Stack"/>
 </p>
 
 <p align="center">
@@ -69,11 +85,11 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
