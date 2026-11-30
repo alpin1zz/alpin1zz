@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: output
+  group: lang-stats
   cancel-in-progress: true
 
 jobs:
@@ -26,13 +26,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit to output branch
+      - name: Commit to live-stats branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git fetch origin output
-          git switch output
+          git fetch origin live-stats || true
+          if git rev-parse --verify origin/live-stats >/dev/null 2>&1; then
+            git switch -c live-stats origin/live-stats
+          else
+            git switch --orphan live-stats
+          fi
           cp /tmp/live-stats/*.svg .
           git add -A
           git commit -m "update stats" || echo "no changes"
-          git push origin output
+          git push origin live-stats
