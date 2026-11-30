@@ -54,6 +54,7 @@ for r in repos:
 
 total = sum(langs.values())
 top = sorted(langs.items(), key=lambda x: -x[1])[:10]
+projects = sorted(repos, key=lambda x: x.get("pushed_at") or "", reverse=True)[:3]
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%d %b %Y %H:%M UTC")
 
 def lang_svg(sfx):
@@ -83,39 +84,44 @@ def lang_svg(sfx):
 def fmt_date(iso):
     return datetime.datetime.strptime(iso[:10], "%Y-%m-%d").strftime("%d %b %Y") if iso else ""
 
-def project_svg(sfx):
+def projects_svg(sfx):
     t = THEMES[sfx]
-    if not repos:
+    if not projects:
         return None
-    r = sorted(repos, key=lambda x: x.get("pushed_at") or "", reverse=True)[0]
-    name = r["name"]
-    desc = r.get("description") or "No description"
-    desc = desc if len(desc) <= 72 else desc[:69] + "..."
-    lang = r.get("language") or "Other"
-    c = COLORS.get(lang, "#8b949e")
-    stars = r.get("stargazers_count", 0)
-    forks = r.get("forks_count", 0)
-    updated = fmt_date(r.get("pushed_at"))
-    H = 158
+    H = 64 + len(projects) * 36 + 40
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']
     p.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="{t["panel"]}" stroke="{t["stroke"]}"/>')
-    p.append(f'<text x="20" y="34" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1.5" fill="{t["sub"]}">LATEST PROJECT</text>')
-    p.append(f'<text x="20" y="62" font-family="{FONT}" font-size="17" font-weight="700" fill="{t["text"]}">{esc(name)}</text>')
-    p.append(f'<text x="20" y="88" font-family="{FONT}" font-size="11" fill="{t["sub"]}">{esc(desc[:72])}</text>')
-    p.append(f'<circle cx="26" cy="118" r="5" fill="{c}"/>')
-    p.append(f'<text x="38" y="122" font-family="{FONT}" font-size="11" font-weight="600" fill="{t["text"]}">{esc(lang)}</text>')
-    p.append(f'<text x="170" y="122" font-family="{FONT}" font-size="11" fill="{t["sub"]}">★ {stars}</text>')
-    p.append(f'<text x="240" y="122" font-family="{FONT}" font-size="11" fill="{t["sub"]}">⑂ {forks}</text>')
-    p.append(f'<text x="{W-20}" y="122" text-anchor="end" font-family="{FONT}" font-size="11" fill="{t["sub"]}">updated {esc(updated)}</text>')
+    p.append(f'<text x="20" y="36" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="1.5" fill="{t["text"]}">PROJECTS</text>')
+    p.append(f'<text x="{W-20}" y="36" text-anchor="end" font-family="{FONT}" font-size="10" fill="{t["sub"]}">{len(repos)} public</text>')
+    y = 58
+    for i, r in enumerate(projects):
+        lang = r.get("language") or "Other"
+        c = COLORS.get(lang, "#8b949e")
+        name = r["name"]
+        if len(name) > 26:
+            name = name[:24] + ".."
+        stars = r.get("stargazers_count", 0)
+        updated = fmt_date(r.get("pushed_at"))
+        p.append(f'<text x="20" y="{y+9}" font-family="{FONT}" font-size="12" font-weight="600" fill="{t["text"]}">{esc(name)}</text>')
+        p.append(f'<circle cx="240" cy="{y+5}" r="5" fill="{c}"/>')
+        p.append(f'<text x="252" y="{y+9}" font-family="{FONT}" font-size="11" fill="{t["sub"]}">{esc(lang)}</text>')
+        p.append(f'<text x="350" y="{y+9}" font-family="{FONT}" font-size="11" fill="{t["sub"]}">★ {stars}</text>')
+        p.append(f'<text x="{W-20}" y="{y+9}" text-anchor="end" font-family="{FONT}" font-size="11" fill="{t["sub"]}">{esc(updated)}</text>')
+        if i < len(projects) - 1:
+            p.append(f'<line x1="20" y1="{y+20}" x2="{W-20}" y2="{y+20}" stroke="{t["stroke"]}"/>')
+        y += 36
+    p.append(f'<line x1="20" y1="{y-14}" x2="{W-20}" y2="{y-14}" stroke="{t["stroke"]}"/>')
+    p.append(f'<text x="20" y="{y+4}" font-family="{FONT}" font-size="10" fill="{t["sub"]}">alpin1zz · auto-updated {esc(now)}</text>')
     p.append("</svg>")
     return "\n".join(p)
 
 for sfx in THEMES:
     with open(f"{OUT_DIR}/lang-stats{sfx}.svg", "w") as f:
         f.write(lang_svg(sfx))
-    svg = project_svg(sfx)
+    svg = projects_svg(sfx)
     if svg:
         with open(f"{OUT_DIR}/project-card{sfx}.svg", "w") as f:
             f.write(svg)
     print(f"{OUT_DIR}/lang-stats{sfx}.svg yazildi")
 print("top diller:", [(n, round(b / total * 100, 1)) for n, b in top])
+print("projeler:", [r["name"] for r in projects])
