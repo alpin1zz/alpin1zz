@@ -54,7 +54,8 @@ for r in repos:
 
 total = sum(langs.values())
 top = sorted(langs.items(), key=lambda x: -x[1])[:10]
-projects = sorted(repos, key=lambda x: x.get("pushed_at") or "", reverse=True)[:3]
+projects = [r for r in repos if r["name"] != USER]
+projects = sorted(projects, key=lambda x: x.get("pushed_at") or "", reverse=True)[:3]
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%d %b %Y %H:%M UTC")
 
 def lang_svg(sfx):
